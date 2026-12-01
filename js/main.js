@@ -119,7 +119,6 @@ const NAVS = {
   ]
 };
 
-/* === MOTOR DE INTELIGENCIA ARTIFICIAL Y CÁLCULO EQUITATIVO (HU-06 y HU-10) === */
 function getAiAnalysis() {
   const totalMembers = state.families.reduce(function(acc, f) { return acc + f.members; }, 0);
   const waterPct = Math.round((state.water / state.capacity) * 100);
